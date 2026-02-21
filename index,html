@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SmartAI</title>
+</head>
+<body>
+<h1>Welcome to SmartAI 🤖</h1>
+<p>Your AI website is live!</p>
+
+<input type="text" id="msg" placeholder="Type message">
+<button onclick="reply()">Send</button>
+
+<p id="response"></p>
+
+<script>
+function reply() {
+var msg = document.getElementById("msg").value;
+document.getElementById("response").innerHTML =
+"SmartAI: You said " + msg;
+}
+</script>
+
+</body>
+</html>
